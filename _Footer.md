@@ -1,9 +1,1 @@
-Bruno Vázquez Espinoza		A00838521
-Israel Booz Rodríguez Zavala	A00840268 
-Samira Hazim Rodriguez          A00839456
-Ángela Rodríguez Garza          A01285740
-Ernesto De Luna Quintero        A01384008
-
-
-
-Gpo. 104 
+![WhatsApp Image 2026-02-22 at 4 17 25 PM](https://github.com/user-attachments/assets/0007b793-2256-4cd8-8ffd-01f039c5b740)
