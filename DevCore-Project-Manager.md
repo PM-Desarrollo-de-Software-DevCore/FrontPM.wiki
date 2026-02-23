@@ -1,4 +1,4 @@
-### Integrantes de DevCore
+### Integrantes del equipo
 
 * Bruno Vázquez Espinoza		A00838521
 * Israel Booz Rodríguez Zavala	A00840268 
