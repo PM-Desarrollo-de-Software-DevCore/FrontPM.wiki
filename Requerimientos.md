@@ -8,3 +8,9 @@
 
 
 ### Requerimientos no funcionales
+| ID      | Fragmento de Narrativa | Requerimiento No Funcional (RNF) | Especificación | Métrica | Nombre del alumno |
+|---------|------------------------|----------------------------------|----------------|---------|-------------------|
+| RNF-01 | Al ser un sistema de gestión de proyectos, debe estar disponible el mayor tiempo posible, con ventana de mantenimiento en horas no laborales. | El sistema debe estar disponible 24/7, con ventanas de mantenimiento programadas en fines de semana o madrugada. | Todo el sistema debe cumplir con esta restricción. | Porcentaje de disponibilidad del sistema ≥ 95%. | Israel Rodríguez |
+| RNF-02 | La plataforma maneja datos sensibles, por lo que se busca minimizar la exposición de datos innecesarios. | Minimizar los datos recolectados y conservar únicamente los necesarios para la operación del sistema. | Todos los registros de usuario y campos en la base de datos deben estar justificados por un requerimiento funcional. | 100% de los campos en la base de datos deben estar trazados a un requerimiento funcional. | Ernesto de Luna |
+| RNF-03 | Al ser un sistema colaborativo en tiempo real, se requiere un tiempo de respuesta corto en el envío de correos electrónicos. | El sistema no debe tardar más de 5 minutos en enviar el correo electrónico de notificación. | Aplica en la pantalla de recuperación de cuenta y notificaciones automáticas. | Tiempo máximo de entrega del correo ≤ 5 minutos desde su envío. | Israel Rodríguez |
+| RNF-04 | Se necesita que la interfaz sea fácil de usar en cualquier dispositivo. | La interfaz debe ser responsiva (adaptable a móviles y tablets). | Toda la interfaz del sistema debe ajustarse a distintos tamaños de pantalla. | Validación mediante ResponsivelyApp en todos los dispositivos soportados. | Ernesto de Luna |
